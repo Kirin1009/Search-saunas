@@ -1,0 +1,73 @@
+fid,name,pref,city,type
+gifu001,ぎふ清流ととのうサウナ,岐阜県,岐阜市,sauna
+gifu002,新岐阜サウナ,岐阜県,岐阜市,sauna
+gifu003,いろは（JR岐阜駅前 プライベートサウナ&蕎麦バー）,岐阜県,岐阜市,private
+gifu004,サウーニャ.エイワン,岐阜県,岐阜市,private
+gifu005,公園の湯,岐阜県,岐阜市,sento
+gifu006,金太郎湯,岐阜県,岐阜市,sento
+gifu007,かぎや温泉,岐阜県,岐阜市,sento
+gifu008,松乃湯,岐阜県,岐阜市,sento
+gifu009,ゆのヤマヨ,岐阜県,岐阜市,sento
+gifu010,岐阜各務原 恵みの湯,岐阜県,各務原市,sento
+gifu011,羽島市老人福祉センター 羽島温泉,岐阜県,羽島市,onsen
+gifu012,ぬくい温泉 別館 ぬくいの湯,岐阜県,本巣市,onsen
+gifu013,ぎなん温泉,岐阜県,岐南町,onsen
+gifu014,湯どころ みのり,岐阜県,岐南町,onsen
+gifu015,THE WATERS -Retreat Terrace Enbara-,岐阜県,山県市,outdoor
+gifu016,大垣サウナ,岐阜県,大垣市,sauna
+gifu017,田辺温熱保養所,岐阜県,大垣市,sauna
+gifu018,竹内浴場,岐阜県,大垣市,sento
+gifu019,都湯,岐阜県,大垣市,sento
+gifu020,湯の花湯,岐阜県,大垣市,sento
+gifu021,大垣天然温泉 湯の城,岐阜県,大垣市,onsen
+gifu022,天然温泉 大垣コロナの湯,岐阜県,大垣市,onsen
+gifu023,プライベートサウナ 養老たまゆら,岐阜県,養老町,private
+gifu024,養老温泉 ゆせんの里,岐阜県,養老町,onsen
+gifu025,安八温泉保養センター,岐阜県,安八町,onsen
+gifu026,海津温泉 宙舟の湯,岐阜県,海津市,onsen
+gifu027,いび川温泉 藤橋の湯,岐阜県,揖斐川町,onsen
+gifu028,かすがモリモリ村 リフレッシュ館,岐阜県,揖斐川町,onsen
+gifu029,天然温泉 池田温泉 本館,岐阜県,池田町,onsen
+gifu030,池田温泉 新館,岐阜県,池田町,onsen
+gifu031,おおの温泉,岐阜県,大野町,onsen
+gifu032,ITADORI SAUNA,岐阜県,関市,outdoor
+gifu033,寺子屋サウナ,岐阜県,関市,private
+gifu034,倉知温泉 マーゴの湯,岐阜県,関市,sento
+gifu035,上之保温泉ほほえみの湯 With MAGO,岐阜県,関市,onsen
+gifu036,ひょうろくサウナ,岐阜県,美濃市,outdoor
+gifu037,ぎふ清流里山公園 里山の湯,岐阜県,美濃加茂市,onsen
+gifu038,つづやビレッジ 里山のサウナ/古民家宿,岐阜県,美濃加茂市,private
+gifu039,Spa Resort 湯の華アイランド,岐阜県,可児市,onsen
+gifu040,天然温泉 三峰,岐阜県,可児市,onsen
+gifu041,満天の湯（ウイングヒルズ白鳥リゾート）,岐阜県,郡上市,onsen
+gifu042,Villa Sanctuary,岐阜県,郡上市,private
+gifu043,sauna&villa Higenos（ヒゲノス）,岐阜県,郡上市,private
+gifu044,四季の里,岐阜県,郡上市,private
+gifu045,ヤオツサウナ&スパイス,岐阜県,八百津町,sauna
+gifu046,関観光ホテル 西の屋別館 武芸川温泉,岐阜県,関市,onsen
+gifu047,天光の湯,岐阜県,多治見市,onsen
+gifu048,中津川温泉 クアリゾート湯舟沢,岐阜県,中津川市,onsen
+gifu049,くしはら温泉 ささゆりの湯,岐阜県,恵那市,onsen
+gifu050,RVパーク s-craft,岐阜県,恵那市,outdoor
+gifu051,土岐よりみち温泉,岐阜県,土岐市,onsen
+gifu052,とき温泉 KAMABA,岐阜県,土岐市,onsen
+gifu053,バーデンパーク SOGI,岐阜県,土岐市,onsen
+gifu054,白狐温泉 今井屋 hinata,岐阜県,瑞浪市,onsen
+gifu055,鷹の湯,岐阜県,高山市,sento
+gifu056,ゆうとぴあ稲荷湯,岐阜県,高山市,sento
+gifu057,ひだまりの湯,岐阜県,高山市,sento
+gifu058,新くるみランド（個室貸切サウナ）,岐阜県,高山市,outdoor
+gifu059,高山グリーンホテル 天領の湯,岐阜県,高山市,hotel
+gifu060,飛騨花里の湯 高山桜庵,岐阜県,高山市,hotel
+gifu061,FAV LUX 飛騨高山,岐阜県,高山市,hotel
+gifu062,奥飛騨ガーデンホテル焼岳,岐阜県,高山市,hotel
+gifu063,ひらゆの森,岐阜県,高山市,onsen
+gifu064,ぬく森の湯 すぱーふる,岐阜県,飛騨市,onsen
+gifu065,割石温泉,岐阜県,飛騨市,onsen
+gifu066,TAOYA下呂,岐阜県,下呂市,hotel
+gifu067,下呂温泉 小川屋,岐阜県,下呂市,hotel
+gifu068,クアガーデン露天風呂,岐阜県,下呂市,onsen
+gifu069,下呂温泉 水明館,岐阜県,下呂市,hotel
+gifu070,天然温泉 白川郷の湯,岐阜県,白川村,onsen
+gifu071,大白川温泉 しらみずの湯,岐阜県,白川村,onsen
+gifu072,サルガバンバ,岐阜県,白川村,sauna

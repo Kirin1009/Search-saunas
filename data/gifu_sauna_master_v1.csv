@@ -1,0 +1,73 @@
+fid,name,pref,city,address,address_confidence,lat,lng,geocode_precision,type,features,sauna_temp,mizu_temp,fee_min,hours,holiday,official_url,status,source_url
+gifu001,ぎふ清流ととのうサウナ,岐阜県,岐阜市,岐阜県岐阜市大蔵台10-28 安心スポーツクラブ ジェイ・スクエア内,high,35.452946,136.830902,市街地,sauna,屋外バレルサウナ|自動ロウリュ|水着着用,80-95,16,,平日・土曜・祝日10:00-22:00、日曜10:00-17:30,,https://totonou.dolphin-group.co.jp/,open,https://totonou.dolphin-group.co.jp/
+gifu002,新岐阜サウナ,岐阜県,岐阜市,岐阜県岐阜市一番町7,high,35.417709,136.76178,市街地,sauna,男性専用|カプセル宿泊|深夜|アウフグース,,,1900,11:00-翌10:00,年中無休,https://new-gifu-sauna.com/,open,https://new-gifu-sauna.com/
+gifu003,いろは（JR岐阜駅前 プライベートサウナ&蕎麦バー）,岐阜県,岐阜市,岐阜県岐阜市橋本町2-11,high,35.410793,136.752029,市街地,private,貸切|予約制|個室,,,3500,平日10:00-22:30、土日祝10:00-23:30,水曜,https://iroha-gifu.net/,open,https://iroha-gifu.net/
+gifu004,サウーニャ.エイワン,岐阜県,岐阜市,岐阜県岐阜市細畑6丁目9-1,medium,35.402786,136.786148,市街地,private,貸切|予約制|薪|セルフロウリュ|屋外バレルサウナ,80-89,,,,,,open,https://saunatime.jp/saunas/4823/
+gifu005,公園の湯,岐阜県,岐阜市,岐阜県岐阜市木挽町37,low,35.434837,136.771378,市街地,sento,,,,,,,,open,https://www.mapion.co.jp/phonebook/M09017/21201/22130026694/
+gifu006,金太郎湯,岐阜県,岐阜市,岐阜県岐阜市永楽町1-25,low,35.41877,136.777405,市街地,sento,,,,,15:30-21:00,日曜,,open,http://1010gifu.com/map/kintaroyu/
+gifu007,かぎや温泉,岐阜県,岐阜市,岐阜県岐阜市徹明通8-9,low,35.416584,136.746078,市街地,sento,,,,,,,,open,https://itp.ne.jp/info/210863630300000899/
+gifu008,松乃湯,岐阜県,岐阜市,岐阜県岐阜市加納城南通2丁目2,low,35.398708,136.757629,市街地,sento,,,,,,,,open,https://www.navitime.co.jp/poi?spot=00011-050023812
+gifu009,ゆのヤマヨ,岐阜県,岐阜市,岐阜県岐阜市南本荘一条通15,low,35.408806,136.747025,市街地,sento,,,,,,,,open,https://www.mapion.co.jp/phonebook/M09017/21201/22130043149/
+gifu010,岐阜各務原 恵みの湯,岐阜県,各務原市,岐阜県各務原市鵜沼各務原町2-68,high,35.399788,136.897278,市街地,sento,生ハーブロウリュ|炭酸泉|天然水掛け流し,,,,平日10:00-23:00、休日9:00-23:00,,https://www.meguminoyu.jp/,open,https://www.meguminoyu.jp/
+gifu011,羽島市老人福祉センター 羽島温泉,岐阜県,羽島市,岐阜県羽島市桑原町午南1038番地の1,high,35.25835,136.68338,市街地,onsen,かけ流し|天然温泉,,,100,開館10:00-20:00、入浴10:30-19:50,毎月5日・15日・25日,https://hashima-onsen.jp/,open,https://hashima-onsen.jp/
+gifu012,ぬくい温泉 別館 ぬくいの湯,岐阜県,本巣市,岐阜県本巣市政田字下西浦1953番地,high,35.436504,136.646881,市街地,onsen,岩盤浴|天然温泉|露天風呂,,,800,湯処10:00-24:00,不定休,https://www.nukuinoyu.jp/,open,https://www.nukuinoyu.jp/
+gifu013,ぎなん温泉,岐阜県,岐南町,岐阜県羽島郡岐南町上印食9丁目59-1,high,35.390015,136.787155,市街地,onsen,岩盤浴|天然温泉|露天風呂,,,800,湯処10:00-25:00,不定休,https://www.ginanonsen.jp/,open,https://www.ginanonsen.jp/
+gifu014,湯どころ みのり,岐阜県,岐南町,岐阜県羽島郡岐南町下印食2-60-1,high,35.390495,136.769897,市街地,onsen,岩盤浴|天然温泉|深夜,,,,6:00-24:00,偶数月第2火曜日,https://yudocoro-minori.com/,open,https://yudocoro-minori.com/
+gifu015,THE WATERS -Retreat Terrace Enbara-,岐阜県,山県市,岐阜県山県市円原35-1,medium,35.65881,136.744659,市街地,outdoor,貸切|予約制|屋外|1日2組限定,,,,9:30-16:30,月・火・水（祝日を除く）,https://thewaters.jp/,open,https://prtimes.jp/main/html/rd/p/000000005.000149481.html
+gifu016,大垣サウナ,岐阜県,大垣市,岐阜県大垣市三塚町1222,high,35.363064,136.633362,市街地,sauna,男性専用|年中無休|土曜オールナイト,115,14,1700,11:00-24:00（土曜オールナイト）,年中無休,https://www.ogaki-sauna.com/,open,https://www.ogaki-sauna.com/
+gifu017,田辺温熱保養所,岐阜県,大垣市,岐阜県大垣市波須1丁目515-1,high,35.365131,136.653198,市街地,sauna,薬草蒸し風呂|予約制,,,2000,10:00-17:00,毎月5・15・25・26日、夏季休業あり,https://tanabeonnetsu.com/,open,https://tanabeonnetsu.com/
+gifu018,竹内浴場,岐阜県,大垣市,岐阜県大垣市郭町1-109,low,35.362431,136.616241,市街地,sento,,,,,,,,open,https://www.navitime.co.jp/poi?spot=00011-050876225
+gifu019,都湯,岐阜県,大垣市,岐阜県大垣市錦町48,low,35.366222,136.620255,市街地,sento,,,,,18:00-22:00,月曜日,,open,http://mie-sento.com/list_file2/gifu/oogaki_miyakoyu.htm
+gifu020,湯の花湯,岐阜県,大垣市,岐阜県大垣市桐ケ崎町28,low,35.364708,136.613525,市街地,sento,,,,500,15:30-20:30,金曜日,,open,https://map.yahoo.co.jp/v3/place/ks-VN8y3ECE
+gifu021,大垣天然温泉 湯の城,岐阜県,大垣市,岐阜県大垣市外野2-16,high,35.337383,136.613266,市街地,onsen,ナノ天然温泉|サウナ|岩盤浴,,,,6:00-24:00（火曜のみ9:00開始、金土祝前日は深夜1:00まで）,,https://www.p-castle.co.jp/yunoshiroogaki/,open,https://www.p-castle.co.jp/yunoshiroogaki/
+gifu022,天然温泉 大垣コロナの湯,岐阜県,大垣市,岐阜県大垣市三塚町字西沼523-1 イオンタウン大垣内,high,35.367386,136.630463,市街地,onsen,岩盤浴|サウナ|アウフグースイベント,,,,6:00-24:00,,https://www.korona.co.jp/onsen/ogk/,open,https://www.korona.co.jp/onsen/ogk/
+gifu023,プライベートサウナ 養老たまゆら,岐阜県,養老町,岐阜県養老郡養老町養老公園1277-2,medium,35.283314,136.542114,市街地,private,貸切|予約制|バレルサウナ|露天風呂,,,20000,9:00-18:30（3部制）,不定休,https://yorotamayura.hp.peraichi.com/accommodation_site_p1_1/,open,https://yorotamayura.hp.peraichi.com/accommodation_site_p1_1/
+gifu024,養老温泉 ゆせんの里,岐阜県,養老町,岐阜県養老郡養老町押越1522-1,high,35.298145,136.556793,市街地,onsen,韓国式汗蒸幕|サウナ|露天風呂|ホテル併設,,,,8:00-22:00（本館）,,https://yusennosato.com/,open,https://yusennosato.com/
+gifu025,安八温泉保養センター,岐阜県,安八町,岐阜県安八郡安八町中須202番地,high,35.335205,136.653885,市街地,onsen,露天風呂|壺湯|ひのき湯|町営,,,300,12:30-20:00（最終受付19:30）,月曜日・木曜日、12/29-1/3,https://www.town.anpachi.lg.jp/0000001366.html,open,https://www.town.anpachi.lg.jp/0000001366.html
+gifu026,海津温泉 宙舟の湯,岐阜県,海津市,岐阜県海津市海津町福江560-1,high,35.177193,136.660324,市街地,onsen,源泉かけ流し|箱サウナ（週替わり）,,,580,10:00-21:30,毎月10日（土日祝の場合は翌平日）,,open,https://www.gifu-onsen.jp/ja/oyado/seino/kaizu/kaizu
+gifu027,いび川温泉 藤橋の湯,岐阜県,揖斐川町,岐阜県揖斐郡揖斐川町東横山207,high,35.598362,136.480057,市街地,onsen,露天風呂|サウナ|水風呂|貸切家族風呂|道の駅併設,,,700,10:00-21:00（4-11月）／10:00-20:00（12-3月）,木曜日（祝日の場合は翌日）、年末年始,https://m-fujihashi.com/spa/,open,https://m-fujihashi.com/spa/
+gifu028,かすがモリモリ村 リフレッシュ館,岐阜県,揖斐川町,岐阜県揖斐郡揖斐川町春日六合3429,high,35.477188,136.499054,市街地,onsen,薬草風呂,96,18,,10:00-21:00（最終受付20:30）,水曜日（祝日の場合は翌日）、年末年始,https://morimorimura.com/,open,https://morimorimura.com/
+gifu029,天然温泉 池田温泉 本館,岐阜県,池田町,岐阜県揖斐郡池田町片山3021-1,high,35.423676,136.546204,市街地,onsen,ジェットバス|サウナ|露天風呂|浴場週替わり,,,700,11:00-22:00（最終受付21:30）,月・火曜日（祝日の場合は営業）,https://www.ikedaonsen.jp/,open,https://www.ikedaonsen.jp/
+gifu030,池田温泉 新館,岐阜県,池田町,岐阜県揖斐郡池田町片山1970-1,medium,35.423676,136.546204,市街地,onsen,サウナ|露天風呂|壺湯|打たせ湯|水風呂,90,,700,,,https://www.ikedaonsen.jp/,open,https://www.gifu-onsen.jp/ja/oyado/seino/ikeda/shinkan
+gifu031,おおの温泉,岐阜県,大野町,岐阜県揖斐郡大野町相羽120-1,medium,35.453808,136.631577,市街地,onsen,プール|ジム|卓球,,,700,10:00-22:00（最終受付21:00）,金曜日,,open,https://www.supersento.com/chubu/gifu/onoonsen.html
+gifu032,ITADORI SAUNA,岐阜県,関市,岐阜県関市板取5877-1,high,35.724922,136.768524,市街地,outdoor,貸切|予約制|薪|テントサウナ|川水風呂,100,19,5000,8:00-19:00,,https://itadori-sauna.com/,open,https://itadori-sauna.com/access/
+gifu033,寺子屋サウナ,岐阜県,関市,岐阜県関市板取6809,high,35.724922,136.768524,市街地,private,貸切|予約制|1日1組限定|寺院,100,,6000,9:30-16:00,水曜日・祝日,https://reserva.be/terrasauna/about,open,https://seki-biz.blog.jp/archives/42115195.html
+gifu034,倉知温泉 マーゴの湯,岐阜県,関市,岐阜県関市倉知516,high,35.477791,136.900055,市街地,sento,,,,,10:00-24:00(土日祝9:00-),不定休,https://www.magonoyu.com/,open,https://www.ma-go.co.jp/magonoyu/
+gifu035,上之保温泉ほほえみの湯 With MAGO,岐阜県,関市,岐阜県関市上之保477,high,35.6441,137.063812,市街地,onsen,RVパーク併設,,,,,,https://hohoemi.ma-go.co.jp/,open,https://hohoemi.ma-go.co.jp/
+gifu036,ひょうろくサウナ,岐阜県,美濃市,岐阜県美濃市片知329-5,high,35.578724,136.899109,市街地,outdoor,貸切|予約制|テントサウナ|板取川|サ飯,110,,,,,https://hyorokusauna.com/,open,https://hyorokusauna.com/facilities/
+gifu037,ぎふ清流里山公園 里山の湯,岐阜県,美濃加茂市,岐阜県美濃加茂市山之上町2292-1,high,35.474476,137.031143,市街地,onsen,,95,15,,10:00-22:00(最終受付21:30),,https://satoyama-park.gifu.jp/spa/,open,https://satoyama-park.gifu.jp/spa/
+gifu038,つづやビレッジ 里山のサウナ/古民家宿,岐阜県,美濃加茂市,岐阜県美濃加茂市三和町廿屋498,high,35.542896,137.036362,市街地,private,貸切|薪|セルフロウリュ|古民家宿|バレルサウナ,95,,,,,https://tsuzuya-village.com/,open,https://tsuzuya-village.com/sauna/
+gifu039,Spa Resort 湯の華アイランド,岐阜県,可児市,岐阜県可児市土田4800-1,high,35.422485,137.000595,市街地,onsen,岩盤浴併設,,,,9:00-25:00,年中無休,https://www.spa-yunohana.com/,open,https://www.spa-yunohana.com/
+gifu040,天然温泉 三峰,岐阜県,可児市,岐阜県可児市大森1748-1,high,35.388065,137.079865,市街地,onsen,露天風呂|掛け流し,,,,10:00-22:30,,https://www.mitsumine-onsen.com/,open,https://www.mitsumine-onsen.com/index.html
+gifu041,満天の湯（ウイングヒルズ白鳥リゾート）,岐阜県,郡上市,岐阜県郡上市白鳥町石徹白峠山1-1,high,36.007595,136.781601,市街地,onsen,水風呂あり|スキー場併設,,,900,季節により変動(ウインター12:00-20:00等),季節休館あり(2026年3/23-4/28休館),https://winghills.net/facilities/bath/,open,https://winghills.net/facilities/bath/
+gifu042,Villa Sanctuary,岐阜県,郡上市,岐阜県郡上市八幡町,low,35.759174,136.945831,市街地,private,貸切|1日1組限定|バレルサウナ|薪|川水風呂,,,,,,https://villa-sanctuary.com/,open,https://villa-sanctuary.com/
+gifu043,sauna&villa Higenos（ヒゲノス）,岐阜県,郡上市,岐阜県郡上市大和町牧1312-1,low,35.815941,136.92514,市街地,private,貸切|1日1組限定|薪|川水風呂,,,,,,https://higenos.jp/,open,https://www.airbnb.jp/rooms/1426425144745891523
+gifu044,四季の里,岐阜県,郡上市,岐阜県郡上市白鳥町,low,35.905273,136.834564,市街地,private,貸切|古民家一棟貸し|薪|24時間利用可,,,,,,https://gujo-shikinosato.com/,open,https://gujo-shikinosato.com/
+gifu045,ヤオツサウナ&スパイス,岐阜県,八百津町,岐阜県加茂郡八百津町八百津4780-7,high,35.494083,137.148254,市街地,sauna,カレー|ログサウナ,,,,11:00-21:00,偶数月第2火曜日,https://www.instagram.com/yaotsusauna,open,https://www.big-advance.site/s/137/2379/company
+gifu046,関観光ホテル 西の屋別館 武芸川温泉,岐阜県,関市,岐阜県関市武芸川町八幡1558-7,high,35.535049,136.843109,市街地,onsen,岩盤浴併設,,,800,10:00-23:00(最終入館22:30),不定休,https://www.mugegawa.jp/,open,https://www.mugegawa.jp/
+gifu047,天光の湯,岐阜県,多治見市,岐阜県多治見市大畑町6-105-1,high,35.316296,137.135101,市街地,onsen,セルフロウリュ|貸切|薪|外気浴,,,900,8:00-23:00(最終受付22:00),年中無休(メンテナンス休館あり),https://tenko-spa.jp/,open,https://tenko-spa.jp/
+gifu048,中津川温泉 クアリゾート湯舟沢,岐阜県,中津川市,岐阜県中津川市神坂280番地,high,35.489983,137.596985,市街地,onsen,,,,700,平日10:00-20:00(最終入館19:30)/休日10:00-21:00(最終入館20:30),,https://www.nakatsugawaonsen.com/,open,https://www.nakatsugawaonsen.com/spa/
+gifu049,くしはら温泉 ささゆりの湯,岐阜県,恵那市,岐阜県恵那市串原3135番地2,high,35.261421,137.422897,市街地,onsen,,,,700,10:00-21:00(受付終了20:00),毎週水曜(祝日の場合営業)、12/30-1/1,https://sasayurinoyu.jp/,open,https://sasayurinoyu.jp/onsen.php
+gifu050,RVパーク s-craft,岐阜県,恵那市,岐阜県恵那市笠置町毛呂窪字滝坂1720-1,high,35.492409,137.375549,市街地,outdoor,予約制|貸切|バレルサウナ|シングル水風呂,110,,,,,https://rvpark-s-craft.github.io/rvpark-s-craft/,open,https://rvpark-s-craft.github.io/rvpark-s-craft/
+gifu051,土岐よりみち温泉,岐阜県,土岐市,岐阜県土岐市土岐ヶ丘4-5-3(テラスゲート土岐内),high,35.334259,137.170532,市街地,onsen,ロウリュ,,,,温泉9:00-23:00(土曜~24:00)/岩盤浴9:00-22:30,毎月第三火曜日(変更の場合あり),https://www.yorimichi-onsen.jp/,open,https://www.yorimichi-onsen.jp/
+gifu052,とき温泉 KAMABA,岐阜県,土岐市,岐阜県土岐市土岐津町土岐口1372番地の1(イオンモール土岐敷地内),high,35.348499,137.153839,市街地,onsen,岩盤浴,,,800,10:00-23:00(最終入館受付22:30),施設メンテナンスで年4回程度,https://www.kamaba-onsen.jp/,open,https://www.kamaba-onsen.jp/
+gifu053,バーデンパーク SOGI,岐阜県,土岐市,岐阜県土岐市曽木町1300番地の1,high,35.293163,137.264694,市街地,onsen,,,,,10:00-22:00(最終受付21:30),毎月第3木曜,https://www.badenpark.net/,open,https://www.badenpark.net/
+gifu054,白狐温泉 今井屋 hinata,岐阜県,瑞浪市,岐阜県瑞浪市釜戸町814,high,35.406696,137.308578,市街地,onsen,ロウリュ,,,1000,9:00-22:00,,https://imaiya2013.com/,open,https://imaiya2013.com/%E9%9C%B2%E5%A4%A9%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%80%8Chinata%E3%81%B2%E3%81%AA%E3%81%9F%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/
+gifu055,鷹の湯,岐阜県,高山市,岐阜県高山市宗猷寺町107番地,high,36.141014,137.265625,市街地,sento,薪|セルフロウリュ,,,500,13:00-22:00,水曜日,https://takanoyu.jimdofree.com/,open,https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85/
+gifu056,ゆうとぴあ稲荷湯,岐阜県,高山市,,low,36.146049,137.252243,大字,sento,,,,,,,https://yutopia-takayama.net/,open,https://yutopia-takayama.net/
+gifu057,ひだまりの湯,岐阜県,高山市,岐阜県高山市冬頭町413,low,36.168999,137.240952,市街地,sento,露天風呂,,,1150,7:30-23:00,年中無休,,open,https://www.supersento.com/chubu/gifu/hi.html
+gifu058,新くるみランド（個室貸切サウナ）,岐阜県,高山市,岐阜県高山市朝日町胡桃島122-1,high,35.964314,137.447021,市街地,outdoor,貸切|予約制|薪|セルフロウリュ|テントサウナ,95,9,3400,9:00-21:00,,https://hoshizora-sauna.com/,open,https://hoshizora-sauna.com/
+gifu059,高山グリーンホテル 天領の湯,岐阜県,高山市,岐阜県高山市西之一色町2-180,high,36.13718,137.24855,市街地,hotel,,,,1500,15:00-23:00,,https://www.takayama-gh.com/,open,https://www.takayama-gh.com/spa/
+gifu060,飛騨花里の湯 高山桜庵,岐阜県,高山市,岐阜県高山市花里町4-313,high,36.1395,137.252502,市街地,hotel,,,,,,,https://dormy-hotels.com/resort/hotels/takayama/,open,https://dormy-hotels.com/resort/hotels/takayama/
+gifu061,FAV LUX 飛騨高山,岐阜県,高山市,,low,36.146049,137.252243,大字,hotel,貸切|予約制|シングル水風呂,90,15,10000,,,https://fav-hotels.com/hotels/lux/hidatakayama/,open,https://fav-hotels.com/hotels/lux/hidatakayama/spa/
+gifu062,奥飛騨ガーデンホテル焼岳,岐阜県,高山市,岐阜県高山市奥飛騨温泉郷一重ヶ根2498-1,high,36.219578,137.556091,市街地,hotel,岩盤浴,,,900,12:00-22:00,,https://www.okuhida-gh.com/,open,https://www.okuhida-gh.com/spa/
+gifu063,ひらゆの森,岐阜県,高山市,岐阜県高山市奥飛騨温泉郷平湯763-1,high,36.173904,137.562256,市街地,onsen,貸切|予約制|露天風呂|バレルサウナ,,,700,10:00-21:00,,https://www.hirayunomori.co.jp/,open,https://www.hirayunomori.co.jp/onsen/
+gifu064,ぬく森の湯 すぱーふる,岐阜県,飛騨市,岐阜県飛騨市古川町黒内1407,high,36.232574,137.106079,市街地,onsen,外気浴,,,700,,火曜日・水曜日,https://www.spafurukawa.com/,open,https://www.spafurukawa.com/
+gifu065,割石温泉,岐阜県,飛騨市,岐阜県飛騨市神岡町割石291,high,36.358543,137.280502,市街地,onsen,,,,500,10:00-20:00,水曜日,https://www.hida-kankou.jp/spot/319,open,https://www.hida-kankou.jp/spot/319
+gifu066,TAOYA下呂,岐阜県,下呂市,岐阜県下呂市森1781,high,35.80582,137.249893,市街地,hotel,,,,,,,https://www.ooedoonsen.jp/taoya-gero/,open,https://www.ooedoonsen.jp/taoya-gero/
+gifu067,下呂温泉 小川屋,岐阜県,下呂市,岐阜県下呂市湯之島570,high,35.809292,137.241272,市街地,hotel,貸切,,,1500,12:00-19:00（曜日により異なる）,,https://www.gero-ogawaya.net/,open,https://www.gero-ogawaya.net/how_to_spend/daytrip/
+gifu068,クアガーデン露天風呂,岐阜県,下呂市,岐阜県下呂市湯之島,low,35.818184,137.248459,市街地,onsen,箱蒸し|露天風呂,,,800,8:00-20:45,木曜日,https://www.gero-spa.com/spot/detail_4.html,open,https://www.gero-spa.com/spot/detail_4.html
+gifu069,下呂温泉 水明館,岐阜県,下呂市,岐阜県下呂市幸田1268,high,35.805378,137.241226,市街地,hotel,,,,1500,11:00-14:00,,https://www.suimeikan.co.jp/,open,https://www.suimeikan.co.jp/hotspring/
+gifu070,天然温泉 白川郷の湯,岐阜県,白川村,岐阜県大野郡白川村荻町337,high,36.252388,136.926086,市街地,onsen,ドライサウナ|露天風呂,,,900,7:00-21:00,木曜日、第2・第4水曜日,https://www.shirakawagou-onsen.jp/,open,https://www.shirakawagou-onsen.jp/hotsprings.html
+gifu071,大白川温泉 しらみずの湯,岐阜県,白川村,岐阜県大野郡白川村平瀬247-7,high,36.146488,136.834167,市街地,onsen,露天風呂|檜風呂,,,900,11:00-20:00,水曜日・第2、第4火曜日,http://hidahakusan.jp/spa/,open,https://www.vill.shirakawa.lg.jp/1162.htm
+gifu072,サルガバンバ,岐阜県,白川村,岐阜県大野郡白川村御母衣316-17,high,36.157818,136.900299,市街地,sauna,貸切|予約制|薪|セルフロウリュ,,,,,,,open,https://shirakawa-go.gr.jp/stay/49/
